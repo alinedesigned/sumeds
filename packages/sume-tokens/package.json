@@ -1,0 +1,24 @@
+{
+  "name": "@sasi/sume-tokens",
+  "version": "0.1.0",
+  "description": "Design tokens do Sumé — fonte única para os design systems Admin, Monitoring e App da SASI.",
+  "type": "module",
+  "main": "./dist/js/index.js",
+  "types": "./dist/js/index.d.ts",
+  "exports": {
+    ".": { "types": "./dist/js/index.d.ts", "default": "./dist/js/index.js" },
+    "./css": "./dist/css/sume.css",
+    "./css/text": "./dist/css/sume-text.css",
+    "./tokens/*": "./tokens/*",
+    "./figma-map.json": "./figma-map.json"
+  },
+  "files": ["dist", "tokens", "figma-map.json"],
+  "sideEffects": ["*.css"],
+  "scripts": {
+    "build": "node build.mjs",
+    "check": "node scripts/check.mjs"
+  },
+  "devDependencies": {
+    "style-dictionary": "^4.4.0"
+  }
+}

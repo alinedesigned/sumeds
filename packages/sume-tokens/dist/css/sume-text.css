@@ -1,0 +1,434 @@
+/* Gerado automaticamente por packages/sume-tokens/build.mjs — não edite à mão. */
+/* Classes utilitárias de texto. Requer sume.css. */
+
+.sume-text-web-circular-body-12-regular {
+  font-family: var(--sume-text-web-circular-body-12-regular-font-family);
+  font-weight: var(--sume-text-web-circular-body-12-regular-font-weight);
+  font-size: var(--sume-text-web-circular-body-12-regular-font-size);
+  line-height: var(--sume-text-web-circular-body-12-regular-line-height);
+  letter-spacing: var(--sume-text-web-circular-body-12-regular-letter-spacing);
+}
+
+.sume-text-web-circular-body-12-medium {
+  font-family: var(--sume-text-web-circular-body-12-medium-font-family);
+  font-weight: var(--sume-text-web-circular-body-12-medium-font-weight);
+  font-size: var(--sume-text-web-circular-body-12-medium-font-size);
+  line-height: var(--sume-text-web-circular-body-12-medium-line-height);
+  letter-spacing: var(--sume-text-web-circular-body-12-medium-letter-spacing);
+}
+
+.sume-text-web-circular-body-14-regular {
+  font-family: var(--sume-text-web-circular-body-14-regular-font-family);
+  font-weight: var(--sume-text-web-circular-body-14-regular-font-weight);
+  font-size: var(--sume-text-web-circular-body-14-regular-font-size);
+  line-height: var(--sume-text-web-circular-body-14-regular-line-height);
+  letter-spacing: var(--sume-text-web-circular-body-14-regular-letter-spacing);
+}
+
+.sume-text-web-circular-body-14-medium {
+  font-family: var(--sume-text-web-circular-body-14-medium-font-family);
+  font-weight: var(--sume-text-web-circular-body-14-medium-font-weight);
+  font-size: var(--sume-text-web-circular-body-14-medium-font-size);
+  line-height: var(--sume-text-web-circular-body-14-medium-line-height);
+  letter-spacing: var(--sume-text-web-circular-body-14-medium-letter-spacing);
+}
+
+.sume-text-web-circular-body-16-regular {
+  font-family: var(--sume-text-web-circular-body-16-regular-font-family);
+  font-weight: var(--sume-text-web-circular-body-16-regular-font-weight);
+  font-size: var(--sume-text-web-circular-body-16-regular-font-size);
+  line-height: var(--sume-text-web-circular-body-16-regular-line-height);
+  letter-spacing: var(--sume-text-web-circular-body-16-regular-letter-spacing);
+}
+
+.sume-text-web-circular-body-16-medium {
+  font-family: var(--sume-text-web-circular-body-16-medium-font-family);
+  font-weight: var(--sume-text-web-circular-body-16-medium-font-weight);
+  font-size: var(--sume-text-web-circular-body-16-medium-font-size);
+  line-height: var(--sume-text-web-circular-body-16-medium-line-height);
+  letter-spacing: var(--sume-text-web-circular-body-16-medium-letter-spacing);
+}
+
+.sume-text-web-circular-body-11 {
+  font-family: var(--sume-text-web-circular-body-11-font-family);
+  font-weight: var(--sume-text-web-circular-body-11-font-weight);
+  font-size: var(--sume-text-web-circular-body-11-font-size);
+  line-height: var(--sume-text-web-circular-body-11-line-height);
+  letter-spacing: var(--sume-text-web-circular-body-11-letter-spacing);
+}
+
+.sume-text-web-circular-h4 {
+  font-family: var(--sume-text-web-circular-h4-font-family);
+  font-weight: var(--sume-text-web-circular-h4-font-weight);
+  font-size: var(--sume-text-web-circular-h4-font-size);
+  line-height: var(--sume-text-web-circular-h4-line-height);
+  letter-spacing: var(--sume-text-web-circular-h4-letter-spacing);
+}
+
+.sume-text-web-circular-h5 {
+  font-family: var(--sume-text-web-circular-h5-font-family);
+  font-weight: var(--sume-text-web-circular-h5-font-weight);
+  font-size: var(--sume-text-web-circular-h5-font-size);
+  line-height: var(--sume-text-web-circular-h5-line-height);
+  letter-spacing: var(--sume-text-web-circular-h5-letter-spacing);
+}
+
+.sume-text-web-circular-h6 {
+  font-family: var(--sume-text-web-circular-h6-font-family);
+  font-weight: var(--sume-text-web-circular-h6-font-weight);
+  font-size: var(--sume-text-web-circular-h6-font-size);
+  line-height: var(--sume-text-web-circular-h6-line-height);
+  letter-spacing: var(--sume-text-web-circular-h6-letter-spacing);
+}
+
+.sume-text-web-inter-body-12-regular {
+  font-family: var(--sume-text-web-inter-body-12-regular-font-family);
+  font-weight: var(--sume-text-web-inter-body-12-regular-font-weight);
+  font-size: var(--sume-text-web-inter-body-12-regular-font-size);
+  line-height: var(--sume-text-web-inter-body-12-regular-line-height);
+  letter-spacing: var(--sume-text-web-inter-body-12-regular-letter-spacing);
+}
+
+.sume-text-web-inter-body-12-medium {
+  font-family: var(--sume-text-web-inter-body-12-medium-font-family);
+  font-weight: var(--sume-text-web-inter-body-12-medium-font-weight);
+  font-size: var(--sume-text-web-inter-body-12-medium-font-size);
+  line-height: var(--sume-text-web-inter-body-12-medium-line-height);
+  letter-spacing: var(--sume-text-web-inter-body-12-medium-letter-spacing);
+}
+
+.sume-text-web-inter-body-14-regular {
+  font-family: var(--sume-text-web-inter-body-14-regular-font-family);
+  font-weight: var(--sume-text-web-inter-body-14-regular-font-weight);
+  font-size: var(--sume-text-web-inter-body-14-regular-font-size);
+  line-height: var(--sume-text-web-inter-body-14-regular-line-height);
+  letter-spacing: var(--sume-text-web-inter-body-14-regular-letter-spacing);
+}
+
+.sume-text-web-inter-body-14-medium {
+  font-family: var(--sume-text-web-inter-body-14-medium-font-family);
+  font-weight: var(--sume-text-web-inter-body-14-medium-font-weight);
+  font-size: var(--sume-text-web-inter-body-14-medium-font-size);
+  line-height: var(--sume-text-web-inter-body-14-medium-line-height);
+  letter-spacing: var(--sume-text-web-inter-body-14-medium-letter-spacing);
+}
+
+.sume-text-web-inter-body-16-regular {
+  font-family: var(--sume-text-web-inter-body-16-regular-font-family);
+  font-weight: var(--sume-text-web-inter-body-16-regular-font-weight);
+  font-size: var(--sume-text-web-inter-body-16-regular-font-size);
+  line-height: var(--sume-text-web-inter-body-16-regular-line-height);
+  letter-spacing: var(--sume-text-web-inter-body-16-regular-letter-spacing);
+}
+
+.sume-text-web-inter-body-16-medium {
+  font-family: var(--sume-text-web-inter-body-16-medium-font-family);
+  font-weight: var(--sume-text-web-inter-body-16-medium-font-weight);
+  font-size: var(--sume-text-web-inter-body-16-medium-font-size);
+  line-height: var(--sume-text-web-inter-body-16-medium-line-height);
+  letter-spacing: var(--sume-text-web-inter-body-16-medium-letter-spacing);
+}
+
+.sume-text-web-inter-body-11 {
+  font-family: var(--sume-text-web-inter-body-11-font-family);
+  font-weight: var(--sume-text-web-inter-body-11-font-weight);
+  font-size: var(--sume-text-web-inter-body-11-font-size);
+  line-height: var(--sume-text-web-inter-body-11-line-height);
+  letter-spacing: var(--sume-text-web-inter-body-11-letter-spacing);
+}
+
+.sume-text-web-inter-h4 {
+  font-family: var(--sume-text-web-inter-h4-font-family);
+  font-weight: var(--sume-text-web-inter-h4-font-weight);
+  font-size: var(--sume-text-web-inter-h4-font-size);
+  line-height: var(--sume-text-web-inter-h4-line-height);
+  letter-spacing: var(--sume-text-web-inter-h4-letter-spacing);
+}
+
+.sume-text-web-inter-h5 {
+  font-family: var(--sume-text-web-inter-h5-font-family);
+  font-weight: var(--sume-text-web-inter-h5-font-weight);
+  font-size: var(--sume-text-web-inter-h5-font-size);
+  line-height: var(--sume-text-web-inter-h5-line-height);
+  letter-spacing: var(--sume-text-web-inter-h5-letter-spacing);
+}
+
+.sume-text-web-inter-h6 {
+  font-family: var(--sume-text-web-inter-h6-font-family);
+  font-weight: var(--sume-text-web-inter-h6-font-weight);
+  font-size: var(--sume-text-web-inter-h6-font-size);
+  line-height: var(--sume-text-web-inter-h6-line-height);
+  letter-spacing: var(--sume-text-web-inter-h6-letter-spacing);
+}
+
+.sume-text-web-noto-arabic-body-12-regular {
+  font-family: var(--sume-text-web-noto-arabic-body-12-regular-font-family);
+  font-weight: var(--sume-text-web-noto-arabic-body-12-regular-font-weight);
+  font-size: var(--sume-text-web-noto-arabic-body-12-regular-font-size);
+  line-height: var(--sume-text-web-noto-arabic-body-12-regular-line-height);
+  letter-spacing: var(--sume-text-web-noto-arabic-body-12-regular-letter-spacing);
+}
+
+.sume-text-web-noto-arabic-body-12-medium {
+  font-family: var(--sume-text-web-noto-arabic-body-12-medium-font-family);
+  font-weight: var(--sume-text-web-noto-arabic-body-12-medium-font-weight);
+  font-size: var(--sume-text-web-noto-arabic-body-12-medium-font-size);
+  line-height: var(--sume-text-web-noto-arabic-body-12-medium-line-height);
+  letter-spacing: var(--sume-text-web-noto-arabic-body-12-medium-letter-spacing);
+}
+
+.sume-text-web-noto-arabic-body-14-regular {
+  font-family: var(--sume-text-web-noto-arabic-body-14-regular-font-family);
+  font-weight: var(--sume-text-web-noto-arabic-body-14-regular-font-weight);
+  font-size: var(--sume-text-web-noto-arabic-body-14-regular-font-size);
+  line-height: var(--sume-text-web-noto-arabic-body-14-regular-line-height);
+  letter-spacing: var(--sume-text-web-noto-arabic-body-14-regular-letter-spacing);
+}
+
+.sume-text-web-noto-arabic-body-14-medium {
+  font-family: var(--sume-text-web-noto-arabic-body-14-medium-font-family);
+  font-weight: var(--sume-text-web-noto-arabic-body-14-medium-font-weight);
+  font-size: var(--sume-text-web-noto-arabic-body-14-medium-font-size);
+  line-height: var(--sume-text-web-noto-arabic-body-14-medium-line-height);
+  letter-spacing: var(--sume-text-web-noto-arabic-body-14-medium-letter-spacing);
+}
+
+.sume-text-web-noto-arabic-body-16-regular {
+  font-family: var(--sume-text-web-noto-arabic-body-16-regular-font-family);
+  font-weight: var(--sume-text-web-noto-arabic-body-16-regular-font-weight);
+  font-size: var(--sume-text-web-noto-arabic-body-16-regular-font-size);
+  line-height: var(--sume-text-web-noto-arabic-body-16-regular-line-height);
+  letter-spacing: var(--sume-text-web-noto-arabic-body-16-regular-letter-spacing);
+}
+
+.sume-text-web-noto-arabic-body-16-medium {
+  font-family: var(--sume-text-web-noto-arabic-body-16-medium-font-family);
+  font-weight: var(--sume-text-web-noto-arabic-body-16-medium-font-weight);
+  font-size: var(--sume-text-web-noto-arabic-body-16-medium-font-size);
+  line-height: var(--sume-text-web-noto-arabic-body-16-medium-line-height);
+  letter-spacing: var(--sume-text-web-noto-arabic-body-16-medium-letter-spacing);
+}
+
+.sume-text-web-noto-arabic-body-11 {
+  font-family: var(--sume-text-web-noto-arabic-body-11-font-family);
+  font-weight: var(--sume-text-web-noto-arabic-body-11-font-weight);
+  font-size: var(--sume-text-web-noto-arabic-body-11-font-size);
+  line-height: var(--sume-text-web-noto-arabic-body-11-line-height);
+  letter-spacing: var(--sume-text-web-noto-arabic-body-11-letter-spacing);
+}
+
+.sume-text-web-noto-arabic-h4 {
+  font-family: var(--sume-text-web-noto-arabic-h4-font-family);
+  font-weight: var(--sume-text-web-noto-arabic-h4-font-weight);
+  font-size: var(--sume-text-web-noto-arabic-h4-font-size);
+  line-height: var(--sume-text-web-noto-arabic-h4-line-height);
+  letter-spacing: var(--sume-text-web-noto-arabic-h4-letter-spacing);
+}
+
+.sume-text-web-noto-arabic-h5 {
+  font-family: var(--sume-text-web-noto-arabic-h5-font-family);
+  font-weight: var(--sume-text-web-noto-arabic-h5-font-weight);
+  font-size: var(--sume-text-web-noto-arabic-h5-font-size);
+  line-height: var(--sume-text-web-noto-arabic-h5-line-height);
+  letter-spacing: var(--sume-text-web-noto-arabic-h5-letter-spacing);
+}
+
+.sume-text-web-noto-arabic-h6 {
+  font-family: var(--sume-text-web-noto-arabic-h6-font-family);
+  font-weight: var(--sume-text-web-noto-arabic-h6-font-weight);
+  font-size: var(--sume-text-web-noto-arabic-h6-font-size);
+  line-height: var(--sume-text-web-noto-arabic-h6-line-height);
+  letter-spacing: var(--sume-text-web-noto-arabic-h6-letter-spacing);
+}
+
+.sume-text-mobile-noto-sans-label-small {
+  font-family: var(--sume-text-mobile-noto-sans-label-small-font-family);
+  font-weight: var(--sume-text-mobile-noto-sans-label-small-font-weight);
+  font-size: var(--sume-text-mobile-noto-sans-label-small-font-size);
+  line-height: var(--sume-text-mobile-noto-sans-label-small-line-height);
+  letter-spacing: var(--sume-text-mobile-noto-sans-label-small-letter-spacing);
+}
+
+.sume-text-mobile-noto-sans-label-small-bold {
+  font-family: var(--sume-text-mobile-noto-sans-label-small-bold-font-family);
+  font-weight: var(--sume-text-mobile-noto-sans-label-small-bold-font-weight);
+  font-size: var(--sume-text-mobile-noto-sans-label-small-bold-font-size);
+  line-height: var(--sume-text-mobile-noto-sans-label-small-bold-line-height);
+  letter-spacing: var(--sume-text-mobile-noto-sans-label-small-bold-letter-spacing);
+}
+
+.sume-text-mobile-noto-sans-label-medium {
+  font-family: var(--sume-text-mobile-noto-sans-label-medium-font-family);
+  font-weight: var(--sume-text-mobile-noto-sans-label-medium-font-weight);
+  font-size: var(--sume-text-mobile-noto-sans-label-medium-font-size);
+  line-height: var(--sume-text-mobile-noto-sans-label-medium-line-height);
+  letter-spacing: var(--sume-text-mobile-noto-sans-label-medium-letter-spacing);
+}
+
+.sume-text-mobile-noto-sans-label-medium-bold {
+  font-family: var(--sume-text-mobile-noto-sans-label-medium-bold-font-family);
+  font-weight: var(--sume-text-mobile-noto-sans-label-medium-bold-font-weight);
+  font-size: var(--sume-text-mobile-noto-sans-label-medium-bold-font-size);
+  line-height: var(--sume-text-mobile-noto-sans-label-medium-bold-line-height);
+  letter-spacing: var(--sume-text-mobile-noto-sans-label-medium-bold-letter-spacing);
+}
+
+.sume-text-mobile-noto-sans-label-large {
+  font-family: var(--sume-text-mobile-noto-sans-label-large-font-family);
+  font-weight: var(--sume-text-mobile-noto-sans-label-large-font-weight);
+  font-size: var(--sume-text-mobile-noto-sans-label-large-font-size);
+  line-height: var(--sume-text-mobile-noto-sans-label-large-line-height);
+  letter-spacing: var(--sume-text-mobile-noto-sans-label-large-letter-spacing);
+}
+
+.sume-text-mobile-noto-sans-body-small {
+  font-family: var(--sume-text-mobile-noto-sans-body-small-font-family);
+  font-weight: var(--sume-text-mobile-noto-sans-body-small-font-weight);
+  font-size: var(--sume-text-mobile-noto-sans-body-small-font-size);
+  line-height: var(--sume-text-mobile-noto-sans-body-small-line-height);
+  letter-spacing: var(--sume-text-mobile-noto-sans-body-small-letter-spacing);
+}
+
+.sume-text-mobile-noto-sans-body-small-bold {
+  font-family: var(--sume-text-mobile-noto-sans-body-small-bold-font-family);
+  font-weight: var(--sume-text-mobile-noto-sans-body-small-bold-font-weight);
+  font-size: var(--sume-text-mobile-noto-sans-body-small-bold-font-size);
+  line-height: var(--sume-text-mobile-noto-sans-body-small-bold-line-height);
+  letter-spacing: var(--sume-text-mobile-noto-sans-body-small-bold-letter-spacing);
+}
+
+.sume-text-mobile-noto-sans-body-large {
+  font-family: var(--sume-text-mobile-noto-sans-body-large-font-family);
+  font-weight: var(--sume-text-mobile-noto-sans-body-large-font-weight);
+  font-size: var(--sume-text-mobile-noto-sans-body-large-font-size);
+  line-height: var(--sume-text-mobile-noto-sans-body-large-line-height);
+  letter-spacing: var(--sume-text-mobile-noto-sans-body-large-letter-spacing);
+}
+
+.sume-text-mobile-noto-sans-headline-small {
+  font-family: var(--sume-text-mobile-noto-sans-headline-small-font-family);
+  font-weight: var(--sume-text-mobile-noto-sans-headline-small-font-weight);
+  font-size: var(--sume-text-mobile-noto-sans-headline-small-font-size);
+  line-height: var(--sume-text-mobile-noto-sans-headline-small-line-height);
+  letter-spacing: var(--sume-text-mobile-noto-sans-headline-small-letter-spacing);
+}
+
+.sume-text-mobile-noto-sans-headline-medium {
+  font-family: var(--sume-text-mobile-noto-sans-headline-medium-font-family);
+  font-weight: var(--sume-text-mobile-noto-sans-headline-medium-font-weight);
+  font-size: var(--sume-text-mobile-noto-sans-headline-medium-font-size);
+  line-height: var(--sume-text-mobile-noto-sans-headline-medium-line-height);
+  letter-spacing: var(--sume-text-mobile-noto-sans-headline-medium-letter-spacing);
+}
+
+.sume-text-mobile-noto-sans-headline-large {
+  font-family: var(--sume-text-mobile-noto-sans-headline-large-font-family);
+  font-weight: var(--sume-text-mobile-noto-sans-headline-large-font-weight);
+  font-size: var(--sume-text-mobile-noto-sans-headline-large-font-size);
+  line-height: var(--sume-text-mobile-noto-sans-headline-large-line-height);
+  letter-spacing: var(--sume-text-mobile-noto-sans-headline-large-letter-spacing);
+}
+
+.sume-text-mobile-noto-sans-display-large {
+  font-family: var(--sume-text-mobile-noto-sans-display-large-font-family);
+  font-weight: var(--sume-text-mobile-noto-sans-display-large-font-weight);
+  font-size: var(--sume-text-mobile-noto-sans-display-large-font-size);
+  line-height: var(--sume-text-mobile-noto-sans-display-large-line-height);
+  letter-spacing: var(--sume-text-mobile-noto-sans-display-large-letter-spacing);
+}
+
+.sume-text-mobile-nunito-sans-label-small {
+  font-family: var(--sume-text-mobile-nunito-sans-label-small-font-family);
+  font-weight: var(--sume-text-mobile-nunito-sans-label-small-font-weight);
+  font-size: var(--sume-text-mobile-nunito-sans-label-small-font-size);
+  line-height: var(--sume-text-mobile-nunito-sans-label-small-line-height);
+  letter-spacing: var(--sume-text-mobile-nunito-sans-label-small-letter-spacing);
+}
+
+.sume-text-mobile-nunito-sans-label-small-bold {
+  font-family: var(--sume-text-mobile-nunito-sans-label-small-bold-font-family);
+  font-weight: var(--sume-text-mobile-nunito-sans-label-small-bold-font-weight);
+  font-size: var(--sume-text-mobile-nunito-sans-label-small-bold-font-size);
+  line-height: var(--sume-text-mobile-nunito-sans-label-small-bold-line-height);
+  letter-spacing: var(--sume-text-mobile-nunito-sans-label-small-bold-letter-spacing);
+}
+
+.sume-text-mobile-nunito-sans-label-medium {
+  font-family: var(--sume-text-mobile-nunito-sans-label-medium-font-family);
+  font-weight: var(--sume-text-mobile-nunito-sans-label-medium-font-weight);
+  font-size: var(--sume-text-mobile-nunito-sans-label-medium-font-size);
+  line-height: var(--sume-text-mobile-nunito-sans-label-medium-line-height);
+  letter-spacing: var(--sume-text-mobile-nunito-sans-label-medium-letter-spacing);
+}
+
+.sume-text-mobile-nunito-sans-label-medium-bold {
+  font-family: var(--sume-text-mobile-nunito-sans-label-medium-bold-font-family);
+  font-weight: var(--sume-text-mobile-nunito-sans-label-medium-bold-font-weight);
+  font-size: var(--sume-text-mobile-nunito-sans-label-medium-bold-font-size);
+  line-height: var(--sume-text-mobile-nunito-sans-label-medium-bold-line-height);
+  letter-spacing: var(--sume-text-mobile-nunito-sans-label-medium-bold-letter-spacing);
+}
+
+.sume-text-mobile-nunito-sans-label-large {
+  font-family: var(--sume-text-mobile-nunito-sans-label-large-font-family);
+  font-weight: var(--sume-text-mobile-nunito-sans-label-large-font-weight);
+  font-size: var(--sume-text-mobile-nunito-sans-label-large-font-size);
+  line-height: var(--sume-text-mobile-nunito-sans-label-large-line-height);
+  letter-spacing: var(--sume-text-mobile-nunito-sans-label-large-letter-spacing);
+}
+
+.sume-text-mobile-nunito-sans-body-small {
+  font-family: var(--sume-text-mobile-nunito-sans-body-small-font-family);
+  font-weight: var(--sume-text-mobile-nunito-sans-body-small-font-weight);
+  font-size: var(--sume-text-mobile-nunito-sans-body-small-font-size);
+  line-height: var(--sume-text-mobile-nunito-sans-body-small-line-height);
+  letter-spacing: var(--sume-text-mobile-nunito-sans-body-small-letter-spacing);
+}
+
+.sume-text-mobile-nunito-sans-body-small-bold {
+  font-family: var(--sume-text-mobile-nunito-sans-body-small-bold-font-family);
+  font-weight: var(--sume-text-mobile-nunito-sans-body-small-bold-font-weight);
+  font-size: var(--sume-text-mobile-nunito-sans-body-small-bold-font-size);
+  line-height: var(--sume-text-mobile-nunito-sans-body-small-bold-line-height);
+  letter-spacing: var(--sume-text-mobile-nunito-sans-body-small-bold-letter-spacing);
+}
+
+.sume-text-mobile-nunito-sans-body-large {
+  font-family: var(--sume-text-mobile-nunito-sans-body-large-font-family);
+  font-weight: var(--sume-text-mobile-nunito-sans-body-large-font-weight);
+  font-size: var(--sume-text-mobile-nunito-sans-body-large-font-size);
+  line-height: var(--sume-text-mobile-nunito-sans-body-large-line-height);
+  letter-spacing: var(--sume-text-mobile-nunito-sans-body-large-letter-spacing);
+}
+
+.sume-text-mobile-nunito-sans-headline-small {
+  font-family: var(--sume-text-mobile-nunito-sans-headline-small-font-family);
+  font-weight: var(--sume-text-mobile-nunito-sans-headline-small-font-weight);
+  font-size: var(--sume-text-mobile-nunito-sans-headline-small-font-size);
+  line-height: var(--sume-text-mobile-nunito-sans-headline-small-line-height);
+  letter-spacing: var(--sume-text-mobile-nunito-sans-headline-small-letter-spacing);
+}
+
+.sume-text-mobile-nunito-sans-headline-medium {
+  font-family: var(--sume-text-mobile-nunito-sans-headline-medium-font-family);
+  font-weight: var(--sume-text-mobile-nunito-sans-headline-medium-font-weight);
+  font-size: var(--sume-text-mobile-nunito-sans-headline-medium-font-size);
+  line-height: var(--sume-text-mobile-nunito-sans-headline-medium-line-height);
+  letter-spacing: var(--sume-text-mobile-nunito-sans-headline-medium-letter-spacing);
+}
+
+.sume-text-mobile-nunito-sans-headline-large {
+  font-family: var(--sume-text-mobile-nunito-sans-headline-large-font-family);
+  font-weight: var(--sume-text-mobile-nunito-sans-headline-large-font-weight);
+  font-size: var(--sume-text-mobile-nunito-sans-headline-large-font-size);
+  line-height: var(--sume-text-mobile-nunito-sans-headline-large-line-height);
+  letter-spacing: var(--sume-text-mobile-nunito-sans-headline-large-letter-spacing);
+}
+
+.sume-text-mobile-nunito-sans-display-large {
+  font-family: var(--sume-text-mobile-nunito-sans-display-large-font-family);
+  font-weight: var(--sume-text-mobile-nunito-sans-display-large-font-weight);
+  font-size: var(--sume-text-mobile-nunito-sans-display-large-font-size);
+  line-height: var(--sume-text-mobile-nunito-sans-display-large-line-height);
+  letter-spacing: var(--sume-text-mobile-nunito-sans-display-large-letter-spacing);
+}

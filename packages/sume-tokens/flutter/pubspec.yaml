@@ -1,0 +1,12 @@
+name: sume_tokens
+description: Design tokens do Sumé (SASI) para Flutter. Gerado a partir de packages/sume-tokens.
+version: 0.1.0
+publish_to: none
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+  flutter: ">=3.10.0"
+
+dependencies:
+  flutter:
+    sdk: flutter

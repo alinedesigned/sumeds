@@ -1,0 +1,1575 @@
+{
+  "source": "Figma ❖ Sumé DS (smxsORypQEdEMPuSrCxhso), export 2026-12-04",
+  "map": {
+    "02: Global Colors/Sumé/Sumé/Gray/gray-10 (1000)": {
+      "token": "color.gray.10",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Gray/gray-50 (900)": {
+      "token": "color.gray.50",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Gray/gray-100 (800)": {
+      "token": "color.gray.100",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Gray/Alpha/gray-100(800)-40%": {
+      "token": "color.gray.alpha.100-40",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Gray/gray-200 (700)": {
+      "token": "color.gray.200",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Gray/gray-300 (600)": {
+      "token": "color.gray.300",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Gray/gray-400 (500)": {
+      "token": "color.gray.400",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Gray/gray-500 (400)": {
+      "token": "color.gray.500",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Gray/gray-600 (300)": {
+      "token": "color.gray.600",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Gray/gray-700 (200)": {
+      "token": "color.gray.700",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Gray/Alpha/gray-800(100)-40%": {
+      "token": "color.gray.alpha.800-40",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Gray/Alpha/gray-800(100)-10%": {
+      "token": "color.gray.alpha.800-10",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Gray/Alpha/gray-800(100)-80": {
+      "token": "color.gray.alpha.800-80",
+      "note": "nome no Figma sem '%' (gray-800(100)-80)"
+    },
+    "02: Global Colors/Sumé/Sumé/Gray/gray-800 (100)": {
+      "token": "color.gray.800",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Gray/gray-900 (50)": {
+      "token": "color.gray.900",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Gray/gray-1000 (10)": {
+      "token": "color.gray.1000",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Ciment/ciment-10(1000)": {
+      "token": "color.ciment.10",
+      "note": "faltava espaço antes de '(1000)'"
+    },
+    "02: Global Colors/Sumé/Sumé/Ciment/ciment-50 (900)": {
+      "token": "color.ciment.50",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Ciment/ciment-100 (800)": {
+      "token": "color.ciment.100",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Ciment/ciment-200 (700)": {
+      "token": "color.ciment.200",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Ciment/ciment-300 (600)": {
+      "token": "color.ciment.300",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Ciment/ciment-400 (500)": {
+      "token": "color.ciment.400",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Ciment/ciment-500 (400)": {
+      "token": "color.ciment.500",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Ciment/ciment-600 (300)": {
+      "token": "color.ciment.600",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Ciment/ciment-700 (200)": {
+      "token": "color.ciment.700",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Ciment/ciment-800 (100)": {
+      "token": "color.ciment.800",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Ciment/ciment-900 (50)": {
+      "token": "color.ciment.900",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Ciment/ciment-1000 (10)": {
+      "token": "color.ciment.1000",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Red/Red-10 (1000)": {
+      "token": "color.red.10",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Red/Red-50 (900)": {
+      "token": "color.red.50",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Red/Red-50 (900) 30%": {
+      "token": "color.red.alpha.50-30",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Red/Red-100 (800)": {
+      "token": "color.red.100",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Red/Red-200 (700)": {
+      "token": "color.red.200",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Red/Red-300 (600)": {
+      "token": "color.red.300",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Red/Red-400 (500)": {
+      "token": "color.red.400",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Red/Red-500 (400)": {
+      "token": "color.red.500",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Red/Red-600 (300)": {
+      "token": "color.red.600",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Red/Red-700 (200)": {
+      "token": "color.red.700",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Red/Red-800 (100)": {
+      "token": "color.red.800",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Red/Red-900 (50)": {
+      "token": "color.red.900",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Red/Red-900 (50) 30%": {
+      "token": "color.red.alpha.900-30",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Red/Red-1000 (10)": {
+      "token": "color.red.1000",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Primary/Primary-10 (1000)": {
+      "token": "color.primary.10",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Primary/Primary-50 (900)": {
+      "token": "color.primary.50",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Primary/Primary-50 (900) 30%": {
+      "token": "color.primary.alpha.50-30",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Primary/Primary-100 (800)": {
+      "token": "color.primary.100",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Primary/Primary-200 (700)": {
+      "token": "color.primary.200",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Primary/Primary-300 (600)": {
+      "token": "color.primary.300",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Primary/Primary-400 (500)": {
+      "token": "color.primary.400",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Primary/Primary-500 (400)": {
+      "token": "color.primary.500",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Primary/Primary-600 (300)": {
+      "token": "color.primary.600",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Primary/Primary-700 (200)": {
+      "token": "color.primary.700",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Primary/Primary-800 (100)": {
+      "token": "color.primary.800",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Primary/Primary-900 (50)": {
+      "token": "color.primary.900",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Green/green-10 (1000)": {
+      "token": "color.green.10",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Primary/Primary-900 (50) 30%": {
+      "token": "color.primary.alpha.900-30",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Primary/Primary-1000 (10)": {
+      "token": "color.primary.1000",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Green/green-50 (900)": {
+      "token": "color.green.50",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Green/green-50 (900) 30%": {
+      "token": "color.green.alpha.50-30",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Green/green-100 (800)": {
+      "token": "color.green.100",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Green/green-200 (700)": {
+      "token": "color.green.200",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Green/green-300 (600)": {
+      "token": "color.green.300",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Green/green-400 (500)": {
+      "token": "color.green.400",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Green/green-500 (400)": {
+      "token": "color.green.500",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Green/green-600 (300)": {
+      "token": "color.green.600",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Green/green-700 (200)": {
+      "token": "color.green.700",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Green/green-800 (100)": {
+      "token": "color.green.800",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Green/green-900 (50)": {
+      "token": "color.green.900",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Green/green-900 (50) 30%": {
+      "token": "color.green.alpha.900-30",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Green/green-1000 (10)": {
+      "token": "color.green.1000",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Grass/grass-10 (1000)": {
+      "token": "color.grass.10",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Grass/grass-50 (900)": {
+      "token": "color.grass.50",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Grass/grass-100 (800)": {
+      "token": "color.grass.100",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Grass/grass-200 (700)": {
+      "token": "color.grass.200",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Grass/grass-300 (600)": {
+      "token": "color.grass.300",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Grass/grass-400 (500)": {
+      "token": "color.grass.400",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Grass/grass-500 (400)": {
+      "token": "color.grass.500",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Grass/grass-600 (300)": {
+      "token": "color.grass.600",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Grass/grass-700 (200)": {
+      "token": "color.grass.700",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Grass/grass-800 (100)": {
+      "token": "color.grass.800",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Grass/grass-900 (50)": {
+      "token": "color.grass.900",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Grass/grass-1000 (10)": {
+      "token": "color.grass.1000",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Lime/Lime-10 (1000)": {
+      "token": "color.lime.10",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Lime/Lime-50 (900)": {
+      "token": "color.lime.50",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Lime/Lime-100 (800)": {
+      "token": "color.lime.100",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Lime/Lime-200 (700)": {
+      "token": "color.lime.200",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Lime/Lime-300 (600)": {
+      "token": "color.lime.300",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Lime/Lime-400 (500)": {
+      "token": "color.lime.400",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Lime/Lime-500 (400)": {
+      "token": "color.lime.500",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Lime/Lime-600 (300)": {
+      "token": "color.lime.600",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Lime/Lime-700 (200)": {
+      "token": "color.lime.700",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Lime/Lime-800 (100)": {
+      "token": "color.lime.800",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Lime/Lime-900 (50)": {
+      "token": "color.lime.900",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Lime/Lime-1000 (10)": {
+      "token": "color.lime.1000",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Yellow/Yellow-10 (1000)": {
+      "token": "color.yellow.10",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Yellow/Yellow-50 (900)": {
+      "token": "color.yellow.50",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Yellow/Yellow-50 (900) 30%": {
+      "token": "color.yellow.alpha.50-30",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Yellow/Yellow-100 (800)": {
+      "token": "color.yellow.100",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Yellow/Yellow-200 (700)": {
+      "token": "color.yellow.200",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Yellow/Yellow-300 (600)": {
+      "token": "color.yellow.300",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Yellow/Yellow-400 (500)": {
+      "token": "color.yellow.400",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Yellow/Yellow-500 (400)": {
+      "token": "color.yellow.500",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Yellow/Yellow-600 (300)": {
+      "token": "color.yellow.600",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Yellow/Yellow-700 (200)": {
+      "token": "color.yellow.700",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Yellow/Yellow-800 (100)": {
+      "token": "color.yellow.800",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Yellow/Yellow-900 (50)": {
+      "token": "color.yellow.900",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Yellow/Yellow-900 (50) 30%": {
+      "token": "color.yellow.alpha.900-30",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Yellow/Yellow-1000 (10)": {
+      "token": "color.yellow.1000",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Purple/purple-10 (1000)": {
+      "token": "color.purple.10",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Purple/purple-50 (900)": {
+      "token": "color.purple.50",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Purple/purple-100 (800)": {
+      "token": "color.purple.100",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Purple/purple-200 (700)": {
+      "token": "color.purple.200",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Purple/purple-300 (600)": {
+      "token": "color.purple.300",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Purple/purple-400 (500)": {
+      "token": "color.purple.400",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Purple/purple-500 (400)": {
+      "token": "color.purple.500",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Purple/purple-600 (300)": {
+      "token": "color.purple.600",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Purple/purple-700 (200)": {
+      "token": "color.purple.700",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Purple/purple-800 (100)": {
+      "token": "color.purple.800",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Purple/purple-900 (50)": {
+      "token": "color.purple.900",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Purple/purple-1000 (10)": {
+      "token": "color.purple.1000",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Violet/violet-10 (1000)": {
+      "token": "color.violet.10",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Violet/violet-50 (900)": {
+      "token": "color.violet.50",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Violet/violet-50 (900) 30%": {
+      "token": "color.violet.alpha.50-30",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Violet/violet-100 (800)": {
+      "token": "color.violet.100",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Violet/violet-200 (700)": {
+      "token": "color.violet.200",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Violet/violet-300 (600)": {
+      "token": "color.violet.300",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Violet/violet-400 (500)": {
+      "token": "color.violet.400",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Violet/violet-500 (400)": {
+      "token": "color.violet.500",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Violet/violet-600 (300)": {
+      "token": "color.violet.600",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Violet/violet-700 (200)": {
+      "token": "color.violet.700",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Violet/violet-800 (100)": {
+      "token": "color.violet.800",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Violet/violet-900 (50)": {
+      "token": "color.violet.900",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Violet/violet-900 (50) 30%": {
+      "token": "color.violet.alpha.900-30",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Violet/violet-1000 (10)": {
+      "token": "color.violet.1000",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Blue/Blue-10 (1000)": {
+      "token": "color.blue.10",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Blue/Blue-50 (900)": {
+      "token": "color.blue.50",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Blue/Blue-100 (800)": {
+      "token": "color.blue.100",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Blue/Blue-200 (700)": {
+      "token": "color.blue.200",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Blue/Blue-300 (600)": {
+      "token": "color.blue.300",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Blue/Blue-400 (500)": {
+      "token": "color.blue.400",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Blue/Blue-500 (400)": {
+      "token": "color.blue.500",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Blue/Blue-600 (300)": {
+      "token": "color.blue.600",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Blue/Blue-700 (200)": {
+      "token": "color.blue.700",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Blue/Blue-800 (100)": {
+      "token": "color.blue.800",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Blue/Blue-900 (50)": {
+      "token": "color.blue.900",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Blue/Blue-1000 (10)": {
+      "token": "color.blue.1000",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Indigo/Indigo-10 (1000)": {
+      "token": "color.indigo.10",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Indigo/Indigo-50 (900)": {
+      "token": "color.indigo.50",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Indigo/Indigo-50 (900) 40%": {
+      "token": "color.indigo.alpha.50-40",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Indigo/Indigo-100 (800)": {
+      "token": "color.indigo.100",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Indigo/Indigo-100 (800) 60%": {
+      "token": "color.indigo.alpha.100-60",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Indigo/Indigo-200 (700)": {
+      "token": "color.indigo.200",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Indigo/Indigo-300 (600)": {
+      "token": "color.indigo.300",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Indigo/Indigo-300 (600) 60%": {
+      "token": "color.indigo.alpha.300-60",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Indigo/Indigo-400 (500)": {
+      "token": "color.indigo.400",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Indigo/Indigo-500 (400)": {
+      "token": "color.indigo.500",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Indigo/Indigo-600 (300)": {
+      "token": "color.indigo.600",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Indigo/Indigo-600 (300) 60%": {
+      "token": "color.indigo.alpha.600-60",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Indigo/Indigo-700 (200)": {
+      "token": "color.indigo.700",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Indigo/Indigo-800 (100)": {
+      "token": "color.indigo.800",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Indigo/Indigo-800 (100) 60%": {
+      "token": "color.indigo.alpha.800-60",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Indigo/Indigo-900 (50)": {
+      "token": "color.indigo.900",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Indigo/Indigo-900 (50) 40%": {
+      "token": "color.indigo.alpha.900-40",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Indigo/Indigo-1000 (10)": {
+      "token": "color.indigo.1000",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Pink/Pink-10 (1000)": {
+      "token": "color.pink.10",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Pink/Pink-50 (900)": {
+      "token": "color.pink.50",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Pink/Pink-100 (800)": {
+      "token": "color.pink.100",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Pink/Pink-200 (700)": {
+      "token": "color.pink.200",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Pink/Pink-300 (600)": {
+      "token": "color.pink.300",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Pink/Pink-400 (500)": {
+      "token": "color.pink.400",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Pink/Pink-500 (400)": {
+      "token": "color.pink.500",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Pink/Pink-600 (300)": {
+      "token": "color.pink.600",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Pink/Pink-700 (200)": {
+      "token": "color.pink.700",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Pink/Pink-800 (100)": {
+      "token": "color.pink.800",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Pink/Pink-900 (50)": {
+      "token": "color.pink.900",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Pink/Pink-1000 (10)": {
+      "token": "color.pink.1000",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Cyan/Cyan-10 (1000)": {
+      "token": "color.cyan.10",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Cyan/Cyan-50 (900)": {
+      "token": "color.cyan.50",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Cyan/Cyan-100 (800)": {
+      "token": "color.cyan.100",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Cyan/Cyan-200 (700)": {
+      "token": "color.cyan.200",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Cyan/Cyan-300 (600)": {
+      "token": "color.cyan.300",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Cyan/Cyan-400 (500)": {
+      "token": "color.cyan.400",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Cyan/Cyan-500 (400)": {
+      "token": "color.cyan.500",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Cyan/Cyan-600 (300)": {
+      "token": "color.cyan.600",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Cyan/Cyan-700 (200)": {
+      "token": "color.cyan.700",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Cyan/Cyan-800 (100)": {
+      "token": "color.cyan.800",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Cyan/Cyan-900 (50)": {
+      "token": "color.cyan.900",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Cyan/Cyan-1000 (10)": {
+      "token": "color.cyan.1000",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Teal/Teal-10 (1000)": {
+      "token": "color.teal.10",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Teal/Teal-50 (900)": {
+      "token": "color.teal.50",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Teal/Teal-50 (900) 30%": {
+      "token": "color.teal.alpha.50-30",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Teal/Teal-100 (800)": {
+      "token": "color.teal.100",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Teal/Teal-200 (700)": {
+      "token": "color.teal.200",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Teal/Teal-300 (600)": {
+      "token": "color.teal.300",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Teal/Teal-400 (500)": {
+      "token": "color.teal.400",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Teal/Teal-500 (400)": {
+      "token": "color.teal.500",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Teal/Teal-600 (300)": {
+      "token": "color.teal.600",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Teal/Teal-700 (200)": {
+      "token": "color.teal.700",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Teal/Teal-800 (100)": {
+      "token": "color.teal.800",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Teal/Teal-900 (50)": {
+      "token": "color.teal.900",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Teal/Teal-900 (50) 30%": {
+      "token": "color.teal.alpha.900-30",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Teal/Teal-1000 (10)": {
+      "token": "color.teal.1000",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Orange/orange-10 (1000)": {
+      "token": "color.orange.10",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Orange/orange-50 (900)": {
+      "token": "color.orange.50",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Orange/orange-100 (800)": {
+      "token": "color.orange.100",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Orange/orange-200 (700)": {
+      "token": "color.orange.200",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Orange/orange-300 (600)": {
+      "token": "color.orange.300",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Orange/orange-400 (500)": {
+      "token": "color.orange.400",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Orange/orange-500 (400)": {
+      "token": "color.orange.500",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Orange/orange-600 (300)": {
+      "token": "color.orange.600",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Orange/orange-700 (200)": {
+      "token": "color.orange.700",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Orange/orange-800 (100)": {
+      "token": "color.orange.800",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Orange/orange-900 (50)": {
+      "token": "color.orange.900",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Orange/orange-1000 (10)": {
+      "token": "color.orange.1000",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Tangerine/tangerine-10 (1000)": {
+      "token": "color.tangerine.10",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Tangerine/tangerine-50 (900)": {
+      "token": "color.tangerine.50",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Tangerine/tangerine-100 (800)": {
+      "token": "color.tangerine.100",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Tangerine/tangerine-200 (700)": {
+      "token": "color.tangerine.200",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Tangerine/tangerine-300 (600)": {
+      "token": "color.tangerine.300",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Tangerine/tangerine-400 (500)": {
+      "token": "color.tangerine.400",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Tangerine/tangerine-500 (400)": {
+      "token": "color.tangerine.500",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Tangerine/tangerine-600 (300)": {
+      "token": "color.tangerine.600",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Tangerine/tangerine-700 (200)": {
+      "token": "color.tangerine.700",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Tangerine/tangerine-800 (100)": {
+      "token": "color.tangerine.800",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Tangerine/tangerine-900 (50)": {
+      "token": "color.tangerine.900",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Tangerine/tangerine-1000 (10)": {
+      "token": "color.tangerine.1000",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Brown/Brown-10 (1000)": {
+      "token": "color.brown.10",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Brown/Brown-50 (900)": {
+      "token": "color.brown.50",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Brown/Brown-100 (800)": {
+      "token": "color.brown.100",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Brown/Brown-200 (700)": {
+      "token": "color.brown.200",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Brown/Brown-300 (600)": {
+      "token": "color.brown.300",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Brown/Brown-400 (500)": {
+      "token": "color.brown.400",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Brown/Brown-500 (400)": {
+      "token": "color.brown.500",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Brown/Brown-600 (300)": {
+      "token": "color.brown.600",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Brown/Brown-700 (200)": {
+      "token": "color.brown.700",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Brown/Brown-800 (100)": {
+      "token": "color.brown.800",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Brown/Brown-900 (50)": {
+      "token": "color.brown.900",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Brown/Brown-1000 (10)": {
+      "token": "color.brown.1000",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Pure/Black": {
+      "token": "color.pure.black",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "02: Global Colors/Sumé/Sumé/Pure/White": {
+      "token": "color.pure.white",
+      "note": "prefixo 'Sumé/Sumé/' duplicado removido; escala invertida entre parênteses descartada"
+    },
+    "Primitives/Spacing/spacing-0": {
+      "token": "spacing.0"
+    },
+    "Primitives/Spacing/spacing-4": {
+      "token": "spacing.4"
+    },
+    "Primitives/Spacing/spacing-8": {
+      "token": "spacing.8"
+    },
+    "Primitives/Spacing/spacing-16": {
+      "token": "spacing.16"
+    },
+    "Primitives/Spacing/spacing-24": {
+      "token": "spacing.24"
+    },
+    "Primitives/Spacing/spacing-32": {
+      "token": "spacing.32"
+    },
+    "Primitives/Spacing/spacing-40": {
+      "token": "spacing.40"
+    },
+    "Primitives/Spacing/spacing-48": {
+      "token": "spacing.48"
+    },
+    "Primitives/Spacing/spacing-56": {
+      "token": "spacing.56"
+    },
+    "Primitives/Spacing/spacing-64": {
+      "token": "spacing.64"
+    },
+    "Primitives/Spacing/spacing-80": {
+      "token": "spacing.80"
+    },
+    "Primitives/Spacing/spacing-120": {
+      "token": "spacing.120"
+    },
+    "Primitives/Spacing/spacing-160": {
+      "token": "spacing.160"
+    },
+    "Primitives/Spacing/spacing-200": {
+      "token": "spacing.200"
+    },
+    "Primitives/Padding/padding-0": {
+      "token": "spacing.0",
+      "note": "Padding unificado com Spacing (valores idênticos)"
+    },
+    "Primitives/Padding/padding-4": {
+      "token": "spacing.4",
+      "note": "Padding unificado com Spacing (valores idênticos)"
+    },
+    "Primitives/Padding/padding-8": {
+      "token": "spacing.8",
+      "note": "Padding unificado com Spacing (valores idênticos)"
+    },
+    "Primitives/Padding/padding-16": {
+      "token": "spacing.16",
+      "note": "Padding unificado com Spacing (valores idênticos)"
+    },
+    "Primitives/Padding/padding-24": {
+      "token": "spacing.24",
+      "note": "Padding unificado com Spacing (valores idênticos)"
+    },
+    "Primitives/Padding/padding-32": {
+      "token": "spacing.32",
+      "note": "Padding unificado com Spacing (valores idênticos)"
+    },
+    "Primitives/Padding/padding-40": {
+      "token": "spacing.40",
+      "note": "Padding unificado com Spacing (valores idênticos)"
+    },
+    "Primitives/Padding/padding-64": {
+      "token": "spacing.64",
+      "note": "Padding unificado com Spacing (valores idênticos)"
+    },
+    "Primitives/Sizes/0-pixel": {
+      "token": "size.0"
+    },
+    "Primitives/Sizes/4-pixel": {
+      "token": "size.4"
+    },
+    "Primitives/Sizes/8-pixel": {
+      "token": "size.8"
+    },
+    "Primitives/Sizes/16-pixel": {
+      "token": "size.16"
+    },
+    "Primitives/Sizes/24-pixel": {
+      "token": "size.24"
+    },
+    "Primitives/Sizes/32-pixel": {
+      "token": "size.32"
+    },
+    "Primitives/Sizes/40-pixel": {
+      "token": "size.40"
+    },
+    "Primitives/Sizes/48-pixel": {
+      "token": "size.48"
+    },
+    "Primitives/Sizes/56-pixel": {
+      "token": "size.56"
+    },
+    "Primitives/Sizes/64-pixel": {
+      "token": "size.64"
+    },
+    "Primitives/Sizes/104-pixel": {
+      "token": "size.104"
+    },
+    "Primitives/Sizes/128-pixel": {
+      "token": "size.128"
+    },
+    "Primitives/Sizes/144-pixel": {
+      "token": "size.144"
+    },
+    "Primitives/Sizes/160-pixel": {
+      "token": "size.160"
+    },
+    "Primitives/New group/fill-container-small": {
+      "token": "size.fill-container.small",
+      "note": "grupo 'New group' renomeado para size.fill-container"
+    },
+    "Primitives/New group/fill-container-medium": {
+      "token": "size.fill-container.medium",
+      "note": "grupo 'New group' renomeado para size.fill-container"
+    },
+    "Primitives/New group/fill-container-large": {
+      "token": "size.fill-container.large",
+      "note": "grupo 'New group' renomeado para size.fill-container"
+    },
+    "Primitives/Radius/radius-0": {
+      "token": "radius.0"
+    },
+    "Primitives/Radius/radius-4": {
+      "token": "radius.4"
+    },
+    "Primitives/Radius/radius-8": {
+      "token": "radius.8"
+    },
+    "Primitives/Radius/radius-16": {
+      "token": "radius.16"
+    },
+    "Primitives/Radius/radius-24": {
+      "token": "radius.24"
+    },
+    "Primitives/Radius/full": {
+      "token": "radius.full"
+    },
+    "Primitives/Radius/radius-500": {
+      "token": "radius.full",
+      "note": "radius-500 (500) e full (9999) têm o mesmo efeito visual (pílula); unificados"
+    },
+    "Primitives/Borders/border-0": {
+      "token": "border-width.0"
+    },
+    "Primitives/Borders/border-1": {
+      "token": "border-width.1"
+    },
+    "Primitives/Borders/border-2": {
+      "token": "border-width.2"
+    },
+    "Primitives/Borders/border-4": {
+      "token": "border-width.4"
+    },
+    "Primitives/Borders/border-8": {
+      "token": "border-width.8"
+    },
+    "Primitives/Opacity/Semi Opaque": {
+      "token": "opacity.semi-opaque"
+    },
+    "Primitives/Opacity/Insense": {
+      "token": "opacity.intense",
+      "note": "typo 'Insense' → intense"
+    },
+    "Primitives/Opacity/Medium": {
+      "token": "opacity.medium"
+    },
+    "Primitives/Opacity/Light": {
+      "token": "opacity.light"
+    },
+    "Primitives/Opacity/Semi Transparent": {
+      "token": "opacity.semi-transparent"
+    },
+    "Primitives/Transparency/transparency-0": {
+      "token": "opacity.0",
+      "note": "Transparency (0–100) normalizado para 0–1 e unido a opacity"
+    },
+    "Primitives/Transparency/transparency-10": {
+      "token": "opacity.10",
+      "note": "Transparency (0–100) normalizado para 0–1 e unido a opacity"
+    },
+    "Primitives/Transparency/transparency-25": {
+      "token": "opacity.25",
+      "note": "Transparency (0–100) normalizado para 0–1 e unido a opacity"
+    },
+    "Primitives/Transparency/transparency-50": {
+      "token": "opacity.50",
+      "note": "Transparency (0–100) normalizado para 0–1 e unido a opacity"
+    },
+    "Primitives/Transparency/transparency-75": {
+      "token": "opacity.75",
+      "note": "Transparency (0–100) normalizado para 0–1 e unido a opacity"
+    },
+    "Primitives/Transparency/transparency-100": {
+      "token": "opacity.100",
+      "note": "Transparency (0–100) normalizado para 0–1 e unido a opacity"
+    },
+    "Primitives/Frames/Number": {
+      "token": null,
+      "note": "removido: variável sem uso semântico (valor 0)"
+    },
+    "Primitives/Frames/Number 2": {
+      "token": null,
+      "note": "removido: variável sem uso semântico (valor 0)"
+    },
+    "Primitives/Font Size/10": {
+      "token": "font-size.10"
+    },
+    "Primitives/Font Size/12": {
+      "token": "font-size.12"
+    },
+    "Primitives/Font Size/14": {
+      "token": "font-size.14"
+    },
+    "Primitives/Font Size/16": {
+      "token": "font-size.16"
+    },
+    "Primitives/Font Size/20": {
+      "token": "font-size.20"
+    },
+    "Primitives/Font Size/24": {
+      "token": "font-size.24"
+    },
+    "Primitives/Font Size/32": {
+      "token": "font-size.32"
+    },
+    "Primitives/Font Size/40": {
+      "token": "font-size.40"
+    },
+    "Primitives/Font Size/48": {
+      "token": "font-size.48"
+    },
+    "Primitives/Font Size/64": {
+      "token": "font-size.64"
+    },
+    "Primitives/Line Height/12": {
+      "token": "line-height.12"
+    },
+    "Primitives/Line Height/14": {
+      "token": "line-height.14"
+    },
+    "Primitives/Line Height/16": {
+      "token": "line-height.16"
+    },
+    "Primitives/Line Height/20": {
+      "token": "line-height.20"
+    },
+    "Primitives/Line Height/24": {
+      "token": "line-height.24"
+    },
+    "Primitives/Line Height/32": {
+      "token": "line-height.32"
+    },
+    "Primitives/Line Height/40": {
+      "token": "line-height.40"
+    },
+    "Primitives/Line Height/60": {
+      "token": "line-height.60"
+    },
+    "Typography/font/family/title": {
+      "token": "type.family.title"
+    },
+    "Typography/font/family/body": {
+      "token": "type.family.body"
+    },
+    "Typography/font/weight/label/labelSmall": {
+      "token": "type.weight.label-small"
+    },
+    "Typography/font/weight/label/labelSmallBold": {
+      "token": "type.weight.label-small-bold"
+    },
+    "Typography/font/weight/label/labelMedium": {
+      "token": "type.weight.label-medium"
+    },
+    "Typography/font/weight/label/labelMediumBold": {
+      "token": "type.weight.label-medium-bold"
+    },
+    "Typography/font/weight/label/labelLarge": {
+      "token": "type.weight.label-large"
+    },
+    "Typography/font/weight/Body/bodySmallline": {
+      "token": "type.weight.body-small",
+      "note": "'bodySmallline' → body-small"
+    },
+    "Typography/font/weight/Display/displayLarge": {
+      "token": "type.weight.display-large"
+    },
+    "Typography/font/weight/Body/bodySmallBold": {
+      "token": "type.weight.body-small-bold"
+    },
+    "Typography/font/weight/Body/bodyLarge": {
+      "token": "type.weight.body-large"
+    },
+    "Typography/font/weight/Headline/headlineSmall": {
+      "token": "type.weight.headline-small"
+    },
+    "Typography/font/weight/Headline/headlineMedium": {
+      "token": "type.weight.headline-medium"
+    },
+    "Typography/font/weight/Headline/headlineLarge": {
+      "token": "type.weight.headline-large"
+    },
+    "Typography/font/size/Xss": {
+      "token": "type.size.2xs",
+      "note": "'Xss' → 2xs"
+    },
+    "Typography/font/size/Xs": {
+      "token": "type.size.xs",
+      "note": "'Xs' → xs (minúsculo, como os demais)"
+    },
+    "Typography/font/size/sm": {
+      "token": "type.size.sm"
+    },
+    "Typography/font/size/md": {
+      "token": "type.size.md"
+    },
+    "Typography/font/size/lg": {
+      "token": "type.size.lg"
+    },
+    "Typography/font/size/xl": {
+      "token": "type.size.xl"
+    },
+    "Typography/font/size/2xl": {
+      "token": "type.size.2xl"
+    },
+    "Typography/font/size/3xl": {
+      "token": "type.size.3xl"
+    },
+    "Typography/font/size/4xl": {
+      "token": "type.size.4xl",
+      "note": "ATENÇÃO: no modo large 4xl (48) é menor que 3xl (72). Valores mantidos — decisão pendente"
+    },
+    "Typography/font/line height/xs": {
+      "token": "type.line-height.xs"
+    },
+    "Typography/font/line height/sm": {
+      "token": "type.line-height.sm"
+    },
+    "Typography/font/line height/md": {
+      "token": "type.line-height.md"
+    },
+    "Typography/font/line height/lg": {
+      "token": "type.line-height.lg"
+    },
+    "Typography/font/line height/xl": {
+      "token": "type.line-height.xl"
+    },
+    "Semantic tokens/Buttons/Filled/button-filled-height": {
+      "token": "component.button.filled.height"
+    },
+    "Semantic tokens/Buttons/Filled/button-filled-width": {
+      "token": "component.button.filled.width"
+    },
+    "Semantic tokens/Buttons/Filled/button-filled-padding-height": {
+      "token": "component.button.filled.padding-y",
+      "note": "padding-height → padding-y"
+    },
+    "Semantic tokens/Buttons/Filled/button-filled-padding-width": {
+      "token": "component.button.filled.padding-x",
+      "note": "padding-width → padding-x"
+    },
+    "Semantic tokens/Buttons/Filled/button-filled-spacing": {
+      "token": "component.button.filled.gap"
+    },
+    "Semantic tokens/Buttons/Filled/button-icon-width": {
+      "token": "component.button.filled.icon-size",
+      "note": "width e height do ícone são sempre iguais → icon-size"
+    },
+    "Semantic tokens/Buttons/button-radius": {
+      "token": "component.button.radius"
+    },
+    "Semantic tokens/Inbox/Messages/Input-padding": {
+      "token": "component.inbox.message-input.padding"
+    },
+    "Semantic tokens/Inbox/Messages/Input-spacing": {
+      "token": "component.inbox.message-input.gap"
+    },
+    "Semantic tokens/Inbox/Messages/Input-container-spacing": {
+      "token": "component.inbox.message-input.container-gap"
+    },
+    "Semantic tokens/Inbox/Messages/Input-spacing-text": {
+      "token": "component.inbox.message-input.text-gap"
+    },
+    "Semantic tokens/Inbox/Messages/Input-radius": {
+      "token": "component.inbox.message-input.radius"
+    },
+    "Semantic tokens/Card/card-radius": {
+      "token": "component.card.radius",
+      "note": "no Figma apontava para Spacing; agora aponta para Radius (mesmos valores)"
+    },
+    "Semantic tokens/Card/card-padding": {
+      "token": "component.card.padding"
+    },
+    "Semantic tokens/Card/card-spacing": {
+      "token": "component.card.gap"
+    },
+    "Semantic tokens/Card/on-card-spacing": {
+      "token": "component.card.content-gap"
+    },
+    "Semantic tokens/Buttons/Filled/button-icon-height": {
+      "token": "component.button.filled.icon-size",
+      "note": "unificado com button-icon-width"
+    },
+    "Text style/Web/Circular/BodyText12/Regular": {
+      "token": "text.web.circular.body-12.regular",
+      "note": "Circular Std Book → peso 400"
+    },
+    "Text style/Web/Circular/BodyText12/Medium": {
+      "token": "text.web.circular.body-12.medium"
+    },
+    "Text style/Web/Circular/BodyText14/Regular": {
+      "token": "text.web.circular.body-14.regular",
+      "note": "Circular Std Book → peso 400"
+    },
+    "Text style/Web/Circular/BodyText14/Medium": {
+      "token": "text.web.circular.body-14.medium"
+    },
+    "Text style/Web/Circular/BodyText16/Regular": {
+      "token": "text.web.circular.body-16.regular",
+      "note": "Circular Std Book → peso 400"
+    },
+    "Text style/Web/Circular/BodyText16/Medium": {
+      "token": "text.web.circular.body-16.medium"
+    },
+    "Text style/Web/Circular/BodyText11": {
+      "token": "text.web.circular.body-11"
+    },
+    "Text style/Web/Circular/Headline/H4": {
+      "token": "text.web.circular.h4"
+    },
+    "Text style/Web/Circular/Headline/H5": {
+      "token": "text.web.circular.h5"
+    },
+    "Text style/Web/Circular/Headline/H6": {
+      "token": "text.web.circular.h6"
+    },
+    "Text style/Web/Inter/BodyText12/Regular": {
+      "token": "text.web.inter.body-12.regular"
+    },
+    "Text style/Web/Inter/BodyText12/Medium": {
+      "token": "text.web.inter.body-12.medium",
+      "note": "no Figma 'Medium' usa Inter Semi Bold (600); mantido 600"
+    },
+    "Text style/Web/Inter/BodyText14/Regular": {
+      "token": "text.web.inter.body-14.regular"
+    },
+    "Text style/Web/Inter/BodyText14/Medium": {
+      "token": "text.web.inter.body-14.medium"
+    },
+    "Text style/Web/Inter/BodyText16/Regular": {
+      "token": "text.web.inter.body-16.regular"
+    },
+    "Text style/Web/Inter/BodyText16/Medium": {
+      "token": "text.web.inter.body-16.medium"
+    },
+    "Text style/Web/Inter/BodyText11": {
+      "token": "text.web.inter.body-11"
+    },
+    "Text style/Web/Inter/Headline/H4": {
+      "token": "text.web.inter.h4"
+    },
+    "Text style/Web/Inter/Headline/H5": {
+      "token": "text.web.inter.h5"
+    },
+    "Text style/Web/Inter/Headline/H6": {
+      "token": "text.web.inter.h6"
+    },
+    "Text style/Web/NotoArabic/BodyText12/Regular": {
+      "token": "text.web.noto-arabic.body-12.regular"
+    },
+    "Text style/Web/NotoArabic/BodyText12/Medium": {
+      "token": "text.web.noto-arabic.body-12.medium"
+    },
+    "Text style/Web/NotoArabic/BodyText14/Regular": {
+      "token": "text.web.noto-arabic.body-14.regular"
+    },
+    "Text style/Web/NotoArabic/BodyText14/Medium": {
+      "token": "text.web.noto-arabic.body-14.medium"
+    },
+    "Text style/Web/NotoArabic/BodyText16/Regular": {
+      "token": "text.web.noto-arabic.body-16.regular"
+    },
+    "Text style/Web/NotoArabic/BodyText16/Medium": {
+      "token": "text.web.noto-arabic.body-16.medium"
+    },
+    "Text style/Web/NotoArabic/BodyText11": {
+      "token": "text.web.noto-arabic.body-11"
+    },
+    "Text style/Web/NotoArabic/Headline/H4": {
+      "token": "text.web.noto-arabic.h4",
+      "note": "CORRIGIDO: no Figma usava Inter Bold; agora Noto Sans Arabic Bold como H5/H6"
+    },
+    "Text style/Web/NotoArabic/Headline/H5": {
+      "token": "text.web.noto-arabic.h5"
+    },
+    "Text style/Web/NotoArabic/Headline/H6": {
+      "token": "text.web.noto-arabic.h6"
+    },
+    "Text style/Mobile/NotoSans/labelSmall": {
+      "token": "text.mobile.noto-sans.label-small"
+    },
+    "Text style/Mobile/NotoSans/labelSmallBold": {
+      "token": "text.mobile.noto-sans.label-small-bold"
+    },
+    "Text style/Mobile/NotoSans/labelMedium": {
+      "token": "text.mobile.noto-sans.label-medium"
+    },
+    "Text style/Mobile/NotoSans/labelMediumBold": {
+      "token": "text.mobile.noto-sans.label-medium-bold"
+    },
+    "Text style/Mobile/NotoSans/labelLarge": {
+      "token": "text.mobile.noto-sans.label-large",
+      "note": "CORRIGIDO: line-height estava ligado a Spacing/spacing-16; agora type.line-height.sm (16 no modo default)"
+    },
+    "Text style/Mobile/NotoSans/bodySmallline": {
+      "token": "text.mobile.noto-sans.body-small",
+      "note": "CORRIGIDO: line-height estava ligado a Spacing/spacing-16; agora type.line-height.sm (16 no modo default); 'bodySmallline' → body-small"
+    },
+    "Text style/Mobile/NotoSans/bodySmallBold": {
+      "token": "text.mobile.noto-sans.body-small-bold",
+      "note": "line-height não estava ligado a variável (16px fixo); ligado a type.line-height.xs"
+    },
+    "Text style/Mobile/NotoSans/bodyLarge": {
+      "token": "text.mobile.noto-sans.body-large"
+    },
+    "Text style/Mobile/NotoSans/headlineSmall": {
+      "token": "text.mobile.noto-sans.headline-small"
+    },
+    "Text style/Mobile/NotoSans/headlineMedium": {
+      "token": "text.mobile.noto-sans.headline-medium"
+    },
+    "Text style/Mobile/NotoSans/headlineLarge": {
+      "token": "text.mobile.noto-sans.headline-large"
+    },
+    "Text style/Mobile/NotoSans/displayLarge": {
+      "token": "text.mobile.noto-sans.display-large",
+      "note": "ATENÇÃO: font-size 72 com line-height 48 no modo default — texto vai sobrepor linhas. Valores mantidos — decisão pendente"
+    },
+    "Text style/Mobile/Nunito/labelSmall": {
+      "token": "text.mobile.nunito-sans.label-small"
+    },
+    "Text style/Mobile/Nunito/labelSmallBold": {
+      "token": "text.mobile.nunito-sans.label-small-bold"
+    },
+    "Text style/Mobile/Nunito/labelMedium": {
+      "token": "text.mobile.nunito-sans.label-medium"
+    },
+    "Text style/Mobile/Nunito/labelMediumBold": {
+      "token": "text.mobile.nunito-sans.label-medium-bold"
+    },
+    "Text style/Mobile/Nunito/labelLarge": {
+      "token": "text.mobile.nunito-sans.label-large",
+      "note": "CORRIGIDO: line-height estava ligado a Spacing/spacing-16; agora type.line-height.sm (16 no modo default)"
+    },
+    "Text style/Mobile/Nunito/bodySmallline": {
+      "token": "text.mobile.nunito-sans.body-small",
+      "note": "CORRIGIDO: line-height estava ligado a Spacing/spacing-16; agora type.line-height.sm (16 no modo default); 'bodySmallline' → body-small"
+    },
+    "Text style/Mobile/Nunito/bodySmallBold": {
+      "token": "text.mobile.nunito-sans.body-small-bold",
+      "note": "line-height não estava ligado a variável (16px fixo); ligado a type.line-height.xs"
+    },
+    "Text style/Mobile/Nunito/bodyLarge": {
+      "token": "text.mobile.nunito-sans.body-large"
+    },
+    "Text style/Mobile/Nunito/headlineSmall": {
+      "token": "text.mobile.nunito-sans.headline-small"
+    },
+    "Text style/Mobile/Nunito/headlineMedium": {
+      "token": "text.mobile.nunito-sans.headline-medium"
+    },
+    "Text style/Mobile/Nunito/headlineLarge": {
+      "token": "text.mobile.nunito-sans.headline-large"
+    },
+    "Text style/Mobile/Nunito/displayLarge": {
+      "token": "text.mobile.nunito-sans.display-large",
+      "note": "ATENÇÃO: font-size 72 com line-height 48 no modo default — texto vai sobrepor linhas. Valores mantidos — decisão pendente"
+    },
+    "Effect style/Light/$light-shadow-level-1": {
+      "token": "shadow.light.level-1"
+    },
+    "Effect style/Light/$light-shadow-level-2": {
+      "token": "shadow.light.level-2"
+    },
+    "Effect style/Light/$light-shadow-level-3": {
+      "token": "shadow.light.level-3"
+    },
+    "Effect style/Light/$light-shadow-level-4": {
+      "token": "shadow.light.level-4"
+    },
+    "Effect style/Dark/$dark-shadow-level-1": {
+      "token": "shadow.dark.level-1"
+    },
+    "Effect style/Dark/$dark-shadow-level-2": {
+      "token": "shadow.dark.level-2"
+    },
+    "Effect style/Dark/$dark-shadow-level-3": {
+      "token": "shadow.dark.level-3"
+    },
+    "Effect style/Dark/$dark-shadow-level-4": {
+      "token": "shadow.dark.level-4"
+    }
+  }
+}

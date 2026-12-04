@@ -1,0 +1,200 @@
+{
+  "type": {
+    "family": {
+      "title": {
+        "$type": "fontFamily",
+        "$value": "{font-family.noto-sans}"
+      },
+      "body": {
+        "$type": "fontFamily",
+        "$value": "{font-family.noto-sans}"
+      }
+    },
+    "weight": {
+      "label-small": {
+        "$type": "fontWeight",
+        "$value": "{font-weight.regular}"
+      },
+      "label-small-bold": {
+        "$type": "fontWeight",
+        "$value": "{font-weight.bold}"
+      },
+      "label-medium": {
+        "$type": "fontWeight",
+        "$value": "{font-weight.regular}"
+      },
+      "label-medium-bold": {
+        "$type": "fontWeight",
+        "$value": "{font-weight.bold}"
+      },
+      "label-large": {
+        "$type": "fontWeight",
+        "$value": "{font-weight.bold}"
+      },
+      "body-small": {
+        "$type": "fontWeight",
+        "$value": "{font-weight.regular}"
+      },
+      "display-large": {
+        "$type": "fontWeight",
+        "$value": "{font-weight.bold}"
+      },
+      "body-small-bold": {
+        "$type": "fontWeight",
+        "$value": "{font-weight.bold}"
+      },
+      "body-large": {
+        "$type": "fontWeight",
+        "$value": "{font-weight.regular}"
+      },
+      "headline-small": {
+        "$type": "fontWeight",
+        "$value": "{font-weight.bold}"
+      },
+      "headline-medium": {
+        "$type": "fontWeight",
+        "$value": "{font-weight.bold}"
+      },
+      "headline-large": {
+        "$type": "fontWeight",
+        "$value": "{font-weight.bold}"
+      }
+    },
+    "size": {
+      "2xs": {
+        "$type": "dimension",
+        "$value": "{font-size.12}"
+      },
+      "xs": {
+        "$type": "dimension",
+        "$value": "{font-size.14}"
+      },
+      "sm": {
+        "$type": "dimension",
+        "$value": "{font-size.16}"
+      },
+      "md": {
+        "$type": "dimension",
+        "$value": "{font-size.24}"
+      },
+      "lg": {
+        "$type": "dimension",
+        "$value": "{font-size.32}"
+      },
+      "xl": {
+        "$type": "dimension",
+        "$value": "{font-size.40}"
+      },
+      "2xl": {
+        "$type": "dimension",
+        "$value": "{font-size.56}"
+      },
+      "3xl": {
+        "$type": "dimension",
+        "$value": "{font-size.72}"
+      },
+      "4xl": {
+        "$type": "dimension",
+        "$value": "{font-size.48}"
+      }
+    },
+    "line-height": {
+      "xs": {
+        "$type": "dimension",
+        "$value": "{line-height.16}"
+      },
+      "sm": {
+        "$type": "dimension",
+        "$value": "{line-height.24}"
+      },
+      "md": {
+        "$type": "dimension",
+        "$value": "{line-height.32}"
+      },
+      "lg": {
+        "$type": "dimension",
+        "$value": "{line-height.40}"
+      },
+      "xl": {
+        "$type": "dimension",
+        "$value": "{line-height.48}"
+      }
+    }
+  },
+  "component": {
+    "button": {
+      "filled": {
+        "height": {
+          "$type": "dimension",
+          "$value": "{size.56}"
+        },
+        "width": {
+          "$type": "dimension",
+          "$value": "{size.160}"
+        },
+        "padding-y": {
+          "$type": "dimension",
+          "$value": "{spacing.16}"
+        },
+        "padding-x": {
+          "$type": "dimension",
+          "$value": "{spacing.24}"
+        },
+        "gap": {
+          "$type": "dimension",
+          "$value": "{spacing.8}"
+        },
+        "icon-size": {
+          "$type": "dimension",
+          "$value": "{size.24}"
+        }
+      },
+      "radius": {
+        "$type": "dimension",
+        "$value": "{radius.8}"
+      }
+    },
+    "inbox": {
+      "message-input": {
+        "padding": {
+          "$type": "dimension",
+          "$value": "{spacing.16}"
+        },
+        "gap": {
+          "$type": "dimension",
+          "$value": "{spacing.16}"
+        },
+        "container-gap": {
+          "$type": "dimension",
+          "$value": "{spacing.8}"
+        },
+        "text-gap": {
+          "$type": "dimension",
+          "$value": "{spacing.8}"
+        },
+        "radius": {
+          "$type": "dimension",
+          "$value": "{radius.0}"
+        }
+      }
+    },
+    "card": {
+      "radius": {
+        "$type": "dimension",
+        "$value": "{radius.16}"
+      },
+      "padding": {
+        "$type": "dimension",
+        "$value": "{spacing.16}"
+      },
+      "gap": {
+        "$type": "dimension",
+        "$value": "{spacing.16}"
+      },
+      "content-gap": {
+        "$type": "dimension",
+        "$value": "{spacing.8}"
+      }
+    }
+  }
+}

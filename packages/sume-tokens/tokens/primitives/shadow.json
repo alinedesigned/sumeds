@@ -1,0 +1,88 @@
+{
+  "shadow": {
+    "light": {
+      "level-1": {
+        "$type": "shadow",
+        "$value": {
+          "color": "#0000003d",
+          "offsetX": "0px",
+          "offsetY": "4px",
+          "blur": "8px",
+          "spread": "0px"
+        }
+      },
+      "level-2": {
+        "$type": "shadow",
+        "$value": {
+          "color": "#00000029",
+          "offsetX": "0px",
+          "offsetY": "8px",
+          "blur": "24px",
+          "spread": "0px"
+        }
+      },
+      "level-3": {
+        "$type": "shadow",
+        "$value": {
+          "color": "#00000029",
+          "offsetX": "0px",
+          "offsetY": "16px",
+          "blur": "32px",
+          "spread": "0px"
+        }
+      },
+      "level-4": {
+        "$type": "shadow",
+        "$value": {
+          "color": "#0000003d",
+          "offsetX": "0px",
+          "offsetY": "16px",
+          "blur": "48px",
+          "spread": "0px"
+        }
+      }
+    },
+    "dark": {
+      "level-1": {
+        "$type": "shadow",
+        "$value": {
+          "color": "#0000003d",
+          "offsetX": "0px",
+          "offsetY": "4px",
+          "blur": "8px",
+          "spread": "0px"
+        }
+      },
+      "level-2": {
+        "$type": "shadow",
+        "$value": {
+          "color": "#00000052",
+          "offsetX": "0px",
+          "offsetY": "8px",
+          "blur": "24px",
+          "spread": "0px"
+        }
+      },
+      "level-3": {
+        "$type": "shadow",
+        "$value": {
+          "color": "#00000066",
+          "offsetX": "0px",
+          "offsetY": "16px",
+          "blur": "32px",
+          "spread": "0px"
+        }
+      },
+      "level-4": {
+        "$type": "shadow",
+        "$value": {
+          "color": "#0000007a",
+          "offsetX": "0px",
+          "offsetY": "16px",
+          "blur": "48px",
+          "spread": "0px"
+        }
+      }
+    }
+  }
+}
