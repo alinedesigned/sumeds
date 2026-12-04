@@ -1,0 +1,258 @@
+{
+  "source": "Figma ❖ SASI Pajé (Sumé DS) (oykYG9oCr2Cogato7F8yzb), export 2026-12-04",
+  "modes": {
+    "SASI (Guaraci Light)": "sasi/light",
+    "SASI (Jaci Dark)": "sasi/dark",
+    "Distributor (Guaraci Light)": "distributor/light",
+    "Distributor (Jaci Dark)": "distributor/dark",
+    "Client (Guaraci Light)": "client/light",
+    "Client (Jaci Dark)": "client/dark"
+  },
+  "map": {
+    "✦ SASI Theme/text-color/text-pure": {
+      "token": "theme.text.on-color",
+      "note": "text-pure → on-color: texto sobre fundo colorido; apontava para 'Sumé/Pure/White' (#fcfcfd) de uma coleção antiga do Sumé; agora color.pure.white (#fcfcfc)"
+    },
+    "✦ SASI Theme/text-color/text-primary": {
+      "token": "theme.text.primary",
+      "note": "apontava para 'Sumé/Pure/White' (#fcfcfd) de uma coleção antiga do Sumé; agora color.pure.white (#fcfcfc)"
+    },
+    "✦ SASI Theme/text-color/text-secondary": {
+      "token": "theme.text.secondary"
+    },
+    "✦ SASI Theme/text-color/text-tertiary": {
+      "token": "theme.text.tertiary"
+    },
+    "✦ SASI Theme/text-color/text-disabled": {
+      "token": "theme.text.disabled"
+    },
+    "✦ SASI Theme/text-color/text-primary-color": {
+      "token": "theme.text.brand",
+      "note": "primary-color → brand: muda com a marca (Primary/Violet/Teal)"
+    },
+    "✦ SASI Theme/text-color/text-error": {
+      "token": "theme.text.error"
+    },
+    "✦ SASI Theme/text-color/text-positive": {
+      "token": "theme.text.positive"
+    },
+    "✦ SASI Theme/text-color/text-alert": {
+      "token": "theme.text.warning",
+      "note": "alert → warning, alinhado com bg.warning"
+    },
+    "✦ SASI Theme/text-color/text-blue": {
+      "token": "theme.text.blue",
+      "note": "ATENÇÃO: em Distributor 'blue' é violeta; nome mantido — decisão pendente"
+    },
+    "✦ SASI Theme/text-color/text-tanjiro": {
+      "token": "theme.text.tangerine",
+      "note": "typo 'tanjiro' → tangerine"
+    },
+    "✦ SASI Theme/bg/bg-surface-primary": {
+      "token": "theme.surface.primary"
+    },
+    "✦ SASI Theme/bg/bg-surface-secondary": {
+      "token": "theme.surface.secondary"
+    },
+    "✦ SASI Theme/bg/bg-surface-tertiary": {
+      "token": "theme.surface.tertiary"
+    },
+    "✦ SASI Theme/bg/bg-surface-alpha/bg-surface-alpha-40": {
+      "token": "theme.surface.alpha-40"
+    },
+    "✦ SASI Theme/bg/bg-surface-alpha/bg-surface-alpha-10": {
+      "token": "theme.surface.alpha-10"
+    },
+    "✦ SASI Theme/bg/bg-surface-alpha/bg-surface-alpha-80": {
+      "token": "theme.surface.alpha-80"
+    },
+    "✦ SASI Theme/bg/bg-surface-alpha/bg-surface-primary-alpha": {
+      "token": "theme.surface.brand-alpha",
+      "note": "primary-alpha → brand-alpha"
+    },
+    "✦ SASI Theme/bg/bg-surface-alpha/bg-surface-red-alpha": {
+      "token": "theme.surface.error-alpha",
+      "note": "red-alpha → error-alpha"
+    },
+    "✦ SASI Theme/bg/bg-surface-alpha/bg-surface-green-alpha": {
+      "token": "theme.surface.positive-alpha",
+      "note": "green-alpha → positive-alpha"
+    },
+    "✦ SASI Theme/bg/bg-surface-alpha/bg-surface-yellow-alpha": {
+      "token": "theme.surface.warning-alpha",
+      "note": "yellow-alpha → warning-alpha"
+    },
+    "✦ SASI Theme/bg/bg-surface-alpha/bg-surface-blue": {
+      "token": "theme.surface.accent-blue",
+      "note": "não é alpha; saiu do grupo alpha"
+    },
+    "✦ SASI Theme/bg/bg-surface-alpha/bg-surface-green": {
+      "token": "theme.surface.accent-green",
+      "note": "não é alpha; usa Teal (não Green)"
+    },
+    "✦ SASI Theme/bg/bg-surface-alpha/bg-surface-tanjiro": {
+      "token": "theme.surface.accent-tangerine",
+      "note": "typo 'tanjiro' → tangerine; não é alpha"
+    },
+    "✦ SASI Theme/bg/bg-surface-alpha/bg-surface-yellow": {
+      "token": "theme.surface.accent-yellow",
+      "note": "não é alpha; saiu do grupo alpha"
+    },
+    "✦ SASI Theme/border-color/border-green-subtle": {
+      "token": "theme.border.green-subtle"
+    },
+    "✦ SASI Theme/bg/bg-surface-alpha/bg-surface-code": {
+      "token": "theme.surface.code",
+      "note": "valor literal (preto 8% / 30%), sem alias no Sumé"
+    },
+    "✦ SASI Theme/border-color/border-blue-subtle": {
+      "token": "theme.border.blue-subtle"
+    },
+    "✦ SASI Theme/bg/bg-color/bg-primary": {
+      "token": "theme.bg.brand",
+      "note": "bg-primary → bg.brand (é a cor da marca, não o 'primary' do texto)"
+    },
+    "✦ SASI Theme/bg/bg-color/bg-primary-hover": {
+      "token": "theme.bg.brand-hover"
+    },
+    "✦ SASI Theme/bg/bg-color/bg-primary-active": {
+      "token": "theme.bg.brand-active",
+      "note": "CORRIGIDO: no Client escuro era Teal-800 (igual ao claro); agora Teal-100, seguindo o padrão das outras marcas"
+    },
+    "✦ SASI Theme/bg/bg-color/bg-secondary": {
+      "token": "theme.bg.secondary"
+    },
+    "✦ SASI Theme/bg/bg-color/bg-secondary-hover": {
+      "token": "theme.bg.secondary-hover",
+      "note": "CORRIGIDO: no Distributor escuro usava o valor do modo claro (gray-100 40%); agora gray-800 40% como no SASI escuro; CORRIGIDO: no Client escuro usava o valor do modo claro (gray-100 40%); agora gray-800 40% como no SASI escuro"
+    },
+    "✦ SASI Theme/bg/bg-color/bg-secondary-active": {
+      "token": "theme.bg.secondary-active"
+    },
+    "✦ SASI Theme/bg/bg-color/bg-error": {
+      "token": "theme.bg.error"
+    },
+    "✦ SASI Theme/bg/bg-color/bg-error-hover": {
+      "token": "theme.bg.error-hover"
+    },
+    "✦ SASI Theme/bg/bg-color/bg-error-active": {
+      "token": "theme.bg.error-active"
+    },
+    "✦ SASI Theme/bg/bg-color/bg-tertiary-blue-hover": {
+      "token": "theme.bg.tertiary-brand-hover",
+      "note": "'blue' → brand: segue a marca (Primary/Violet/Teal)"
+    },
+    "✦ SASI Theme/bg/bg-color/bg-tertiary-blue-active": {
+      "token": "theme.bg.tertiary-brand-active",
+      "note": "'blue' → brand: segue a marca (Primary/Violet/Teal)"
+    },
+    "✦ SASI Theme/bg/bg-color/bg-tertiary-error-hover": {
+      "token": "theme.bg.tertiary-error-hover"
+    },
+    "✦ SASI Theme/bg/bg-color/bg-tertiary-error-active": {
+      "token": "theme.bg.tertiary-error-active"
+    },
+    "✦ SASI Theme/bg/bg-color/bg-tertiary-gray-hover": {
+      "token": "theme.bg.tertiary-gray-hover"
+    },
+    "✦ SASI Theme/bg/bg-color/bg-tertiary-gray-active": {
+      "token": "theme.bg.tertiary-gray-active"
+    },
+    "✦ SASI Theme/bg/bg-color/bg-disabled": {
+      "token": "theme.bg.disabled"
+    },
+    "✦ SASI Theme/bg/bg-color/bg-positive": {
+      "token": "theme.bg.positive"
+    },
+    "✦ SASI Theme/bg/bg-color/bg-positive-subtle": {
+      "token": "theme.bg.positive-subtle"
+    },
+    "✦ SASI Theme/bg/bg-color/bg-warning": {
+      "token": "theme.bg.warning"
+    },
+    "✦ SASI Theme/bg/bg-color/bg-warning-subtle": {
+      "token": "theme.bg.warning-subtle"
+    },
+    "✦ SASI Theme/bg/illustration_color/bg-illustration": {
+      "token": "theme.illustration.base"
+    },
+    "✦ SASI Theme/bg/illustration_color/bg-illustration-shadow": {
+      "token": "theme.illustration.shadow"
+    },
+    "✦ SASI Theme/bg/illustration_color/bg-illustration-light": {
+      "token": "theme.illustration.light"
+    },
+    "✦ SASI Theme/bg-input-color/fill-input-error": {
+      "token": "theme.input.bg-error"
+    },
+    "✦ SASI Theme/bg-input-color/fill-input-positive": {
+      "token": "theme.input.bg-positive"
+    },
+    "✦ SASI Theme/fill-icon/fill-pure": {
+      "token": "theme.icon.on-color",
+      "note": "fill-pure → on-color; apontava para 'Sumé/Pure/White' (#fcfcfd) de uma coleção antiga do Sumé; agora color.pure.white (#fcfcfc)"
+    },
+    "✦ SASI Theme/fill-icon/fill-primary": {
+      "token": "theme.icon.primary",
+      "note": "apontava para 'Sumé/Pure/White' (#fcfcfd) de uma coleção antiga do Sumé; agora color.pure.white (#fcfcfc)"
+    },
+    "✦ SASI Theme/fill-icon/fill-secondary": {
+      "token": "theme.icon.secondary"
+    },
+    "✦ SASI Theme/fill-icon/fill-tertiary": {
+      "token": "theme.icon.tertiary"
+    },
+    "✦ SASI Theme/fill-icon/fill-disabled": {
+      "token": "theme.icon.disabled"
+    },
+    "✦ SASI Theme/fill-icon/fill-primary-color": {
+      "token": "theme.icon.brand",
+      "note": "primary-color → brand"
+    },
+    "✦ SASI Theme/fill-icon/fill-error": {
+      "token": "theme.icon.error"
+    },
+    "✦ SASI Theme/fill-icon/fill-positive": {
+      "token": "theme.icon.positive"
+    },
+    "✦ SASI Theme/fill-icon/fill-alert": {
+      "token": "theme.icon.warning",
+      "note": "alert → warning"
+    },
+    "✦ SASI Theme/border-color/border-gray": {
+      "token": "theme.border.gray"
+    },
+    "✦ SASI Theme/border-color/border-secondary": {
+      "token": "theme.border.secondary"
+    },
+    "✦ SASI Theme/border-color/border-gray-subtle": {
+      "token": "theme.border.gray-subtle"
+    },
+    "✦ SASI Theme/border-color/border-primary": {
+      "token": "theme.border.brand",
+      "note": "border-primary → border.brand"
+    },
+    "✦ SASI Theme/border-color/border-error": {
+      "token": "theme.border.error"
+    },
+    "✦ SASI Theme/border-color/border-positive": {
+      "token": "theme.border.positive",
+      "note": "usa Teal, enquanto text/icon/bg positive usam Green — decisão pendente"
+    },
+    "✦ SASI Theme/border-color/border-disabled": {
+      "token": "theme.border.disabled"
+    },
+    "✦ SASI Theme/border-color/border-pure": {
+      "token": "theme.border.inverse",
+      "note": "border-pure → inverse (preto no claro, branco no escuro)"
+    },
+    "✦ SASI Theme/Distributors": {
+      "token": null,
+      "note": "removido: variável STRING com valor 'String value' (placeholder)"
+    },
+    "✦ SASI Theme/System users": {
+      "token": null,
+      "note": "removido: variável STRING com valor 'String value' (placeholder)"
+    }
+  }
+}

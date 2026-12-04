@@ -1,0 +1,22 @@
+{
+  "name": "@sasi/admin",
+  "version": "0.1.0",
+  "description": "SASI Admin Design System (Pajé) — tema por marca (SASI, Distributor, Client) em claro e escuro, construído sobre o Sumé.",
+  "type": "module",
+  "main": "./dist/js/index.js",
+  "types": "./dist/js/index.d.ts",
+  "exports": {
+    ".": { "types": "./dist/js/index.d.ts", "default": "./dist/js/index.js" },
+    "./css/theme": "./dist/css/theme.css",
+    "./tokens/*": "./tokens/*",
+    "./figma-map.json": "./figma-map.json"
+  },
+  "files": ["dist", "tokens", "figma-map.json"],
+  "sideEffects": ["*.css"],
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "dependencies": {
+    "@sasi/sume-tokens": "0.1.0"
+  }
+}

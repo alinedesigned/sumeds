@@ -1,0 +1,298 @@
+{
+  "theme": {
+    "text": {
+      "on-color": {
+        "$type": "color",
+        "$value": "{color.pure.white}"
+      },
+      "primary": {
+        "$type": "color",
+        "$value": "{color.pure.black}"
+      },
+      "secondary": {
+        "$type": "color",
+        "$value": "{color.gray.700}"
+      },
+      "tertiary": {
+        "$type": "color",
+        "$value": "{color.gray.500}"
+      },
+      "disabled": {
+        "$type": "color",
+        "$value": "{color.gray.200}"
+      },
+      "brand": {
+        "$type": "color",
+        "$value": "{color.primary.600}"
+      },
+      "error": {
+        "$type": "color",
+        "$value": "{color.red.600}"
+      },
+      "positive": {
+        "$type": "color",
+        "$value": "{color.green.700}"
+      },
+      "warning": {
+        "$type": "color",
+        "$value": "{color.yellow.600}"
+      },
+      "blue": {
+        "$type": "color",
+        "$value": "{color.primary.600}"
+      },
+      "tangerine": {
+        "$type": "color",
+        "$value": "{color.tangerine.600}"
+      }
+    },
+    "surface": {
+      "primary": {
+        "$type": "color",
+        "$value": "{color.gray.50}"
+      },
+      "secondary": {
+        "$type": "color",
+        "$value": "{color.gray.10}"
+      },
+      "tertiary": {
+        "$type": "color",
+        "$value": "{color.gray.100}"
+      },
+      "alpha-40": {
+        "$type": "color",
+        "$value": "{color.gray.alpha.100-40}"
+      },
+      "alpha-10": {
+        "$type": "color",
+        "$value": "{color.gray.alpha.800-10}"
+      },
+      "alpha-80": {
+        "$type": "color",
+        "$value": "{color.gray.alpha.800-80}"
+      },
+      "brand-alpha": {
+        "$type": "color",
+        "$value": "{color.primary.alpha.50-30}"
+      },
+      "error-alpha": {
+        "$type": "color",
+        "$value": "{color.red.alpha.50-30}"
+      },
+      "positive-alpha": {
+        "$type": "color",
+        "$value": "{color.green.alpha.50-30}"
+      },
+      "warning-alpha": {
+        "$type": "color",
+        "$value": "{color.yellow.alpha.50-30}"
+      },
+      "accent-blue": {
+        "$type": "color",
+        "$value": "{color.primary.200}"
+      },
+      "accent-green": {
+        "$type": "color",
+        "$value": "{color.teal.200}"
+      },
+      "accent-tangerine": {
+        "$type": "color",
+        "$value": "{color.tangerine.200}"
+      },
+      "accent-yellow": {
+        "$type": "color",
+        "$value": "{color.yellow.50}"
+      },
+      "code": {
+        "$type": "color",
+        "$value": "#00000014"
+      }
+    },
+    "border": {
+      "green-subtle": {
+        "$type": "color",
+        "$value": "{color.green.200}"
+      },
+      "blue-subtle": {
+        "$type": "color",
+        "$value": "{color.primary.200}"
+      },
+      "gray": {
+        "$type": "color",
+        "$value": "{color.gray.500}"
+      },
+      "secondary": {
+        "$type": "color",
+        "$value": "{color.gray.700}"
+      },
+      "gray-subtle": {
+        "$type": "color",
+        "$value": "{color.gray.100}"
+      },
+      "brand": {
+        "$type": "color",
+        "$value": "{color.primary.600}"
+      },
+      "error": {
+        "$type": "color",
+        "$value": "{color.red.600}"
+      },
+      "positive": {
+        "$type": "color",
+        "$value": "{color.teal.200}"
+      },
+      "disabled": {
+        "$type": "color",
+        "$value": "{color.gray.50}"
+      },
+      "inverse": {
+        "$type": "color",
+        "$value": "{color.pure.black}"
+      }
+    },
+    "bg": {
+      "brand": {
+        "$type": "color",
+        "$value": "{color.primary.600}"
+      },
+      "brand-hover": {
+        "$type": "color",
+        "$value": "{color.primary.700}"
+      },
+      "brand-active": {
+        "$type": "color",
+        "$value": "{color.primary.800}"
+      },
+      "secondary": {
+        "$type": "color",
+        "$value": "{color.gray.700}"
+      },
+      "secondary-hover": {
+        "$type": "color",
+        "$value": "{color.gray.alpha.100-40}"
+      },
+      "secondary-active": {
+        "$type": "color",
+        "$value": "{color.gray.100}"
+      },
+      "error": {
+        "$type": "color",
+        "$value": "{color.red.600}"
+      },
+      "error-hover": {
+        "$type": "color",
+        "$value": "{color.red.700}"
+      },
+      "error-active": {
+        "$type": "color",
+        "$value": "{color.red.800}"
+      },
+      "tertiary-brand-hover": {
+        "$type": "color",
+        "$value": "{color.primary.50}"
+      },
+      "tertiary-brand-active": {
+        "$type": "color",
+        "$value": "{color.primary.100}"
+      },
+      "tertiary-error-hover": {
+        "$type": "color",
+        "$value": "{color.red.50}"
+      },
+      "tertiary-error-active": {
+        "$type": "color",
+        "$value": "{color.red.100}"
+      },
+      "tertiary-gray-hover": {
+        "$type": "color",
+        "$value": "{color.gray.alpha.100-40}"
+      },
+      "tertiary-gray-active": {
+        "$type": "color",
+        "$value": "{color.gray.100}"
+      },
+      "disabled": {
+        "$type": "color",
+        "$value": "{color.gray.100}"
+      },
+      "positive": {
+        "$type": "color",
+        "$value": "{color.green.700}"
+      },
+      "positive-subtle": {
+        "$type": "color",
+        "$value": "{color.green.50}"
+      },
+      "warning": {
+        "$type": "color",
+        "$value": "{color.yellow.600}"
+      },
+      "warning-subtle": {
+        "$type": "color",
+        "$value": "{color.yellow.50}"
+      }
+    },
+    "illustration": {
+      "base": {
+        "$type": "color",
+        "$value": "{color.gray.200}"
+      },
+      "shadow": {
+        "$type": "color",
+        "$value": "{color.gray.100}"
+      },
+      "light": {
+        "$type": "color",
+        "$value": "{color.gray.10}"
+      }
+    },
+    "input": {
+      "bg-error": {
+        "$type": "color",
+        "$value": "{color.red.50}"
+      },
+      "bg-positive": {
+        "$type": "color",
+        "$value": "{color.green.50}"
+      }
+    },
+    "icon": {
+      "on-color": {
+        "$type": "color",
+        "$value": "{color.pure.white}"
+      },
+      "primary": {
+        "$type": "color",
+        "$value": "{color.pure.black}"
+      },
+      "secondary": {
+        "$type": "color",
+        "$value": "{color.gray.700}"
+      },
+      "tertiary": {
+        "$type": "color",
+        "$value": "{color.gray.500}"
+      },
+      "disabled": {
+        "$type": "color",
+        "$value": "{color.gray.200}"
+      },
+      "brand": {
+        "$type": "color",
+        "$value": "{color.primary.600}"
+      },
+      "error": {
+        "$type": "color",
+        "$value": "{color.red.600}"
+      },
+      "positive": {
+        "$type": "color",
+        "$value": "{color.green.700}"
+      },
+      "warning": {
+        "$type": "color",
+        "$value": "{color.yellow.600}"
+      }
+    }
+  }
+}
