@@ -11,7 +11,7 @@ Sumé (tokens) ──┬──▶ SASI Admin DS        (web · React)
 | Pacote | Status | Conteúdo |
 |---|---|---|
 | [`packages/sume-tokens`](./packages/sume-tokens) | ✅ v0.1.0 | Tokens de cor, espaçamento, tamanho, raio, borda, opacidade, tipografia e sombra, com saída em CSS, TS e Dart |
-| `packages/admin` | ⏳ próximo | Componentes do SASI Admin |
+| [`packages/admin`](./packages/admin) | 🟡 v0.1.0 (tema) | Tema por marca (SASI, Distributor e Client) × claro/escuro; componentes React na fase 2 |
 | `packages/monitoring` | ⏳ | Componentes do SASI Monitoring |
 | `packages/app` | ⏳ | Componentes do SASI App (Flutter) |
 

@@ -2,10 +2,14 @@
   "name": "sumeds",
   "private": true,
   "description": "Monorepo dos design systems da SASI: Sumé (tokens) e, em seguida, Admin, Monitoring e App.",
-  "workspaces": ["packages/*"],
+  "workspaces": [
+    "packages/*"
+  ],
   "scripts": {
-    "build": "npm run build --workspaces --if-present",
+    "build": "npm run build -w @sasi/sume-tokens && npm run build -w @sasi/admin",
     "check": "npm run check --workspaces --if-present"
   },
-  "engines": { "node": ">=20" }
+  "engines": {
+    "node": ">=20"
+  }
 }
